@@ -1,3 +1,3 @@
 #!/bin/bash
-echo "Hello from CentOS 10"
+echo "Hi from CentOS 10"
 date
